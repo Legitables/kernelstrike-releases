@@ -1,0 +1,37 @@
+===============================================================================
+                       KERNELSTRIKE - END USER LICENSE & COPYRIGHT
+                       Developer & Publisher: Legitables.Dev
+===============================================================================
+
+Copyright (c) 2026 Legitables.Dev. All Rights Reserved.
+
+1. PROPRIETARY SOFTWARE NOTICE
+   KernelStrike (including all binaries, assets, artwork, audio, source code,
+   game logic, and associated materials) is the exclusive property of
+   Legitables.Dev and is protected by international copyright laws and treaties.
+
+2. GRANT OF LICENSE
+   Subject to your compliance with these terms, Legitables.Dev grants you a 
+   personal, non-exclusive, non-transferable, revocable license to install and 
+   play KernelStrike for personal, non-commercial entertainment purposes.
+
+3. RESTRICTIONS
+   You may NOT, under any circumstances:
+   a) Decompile, reverse engineer, disassemble, decrypt, or attempt to derive 
+      source code or game resources from KernelStrike.
+   b) Modify, adapt, translate, or create derivative works based on KernelStrike.
+   c) Sell, rent, lease, sublicense, distribute, host, or commercially exploit 
+      the game or any of its assets without prior written consent.
+   d) Circumvent, disable, or modify any security measures, digital rights 
+      management, or server authentication mechanisms.
+
+4. SERVER & MULTIPLAYER SERVICES
+   Access to official multiplayer, matchmaking, and leaderboards is governed by
+   Legitables.Dev server security policies. Unauthorized automated clients, bots,
+   cheats, or modified game binaries will result in immediate termination of service.
+
+5. TRADEMARKS
+   "KernelStrike" and "Legitables.Dev" are trademarks of Legitables.Dev.
+
+For inquiries or permissions, contact: support@legitables.dev
+===============================================================================
