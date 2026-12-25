@@ -14,7 +14,7 @@ A top-down horde-survivor where you're the last line of defense inside your own 
 
 - **Windows**: [KernelStrike Launcher](https://github.com/Legitables/kernelstrike-releases/releases/download/latest/kernelstrike-launcher-pc.zip) — install once, it keeps the game itself up to date from then on
 - **Android**: [KernelStrike Launcher](https://github.com/Legitables/kernelstrike-releases/releases/download/latest/kernelstrike-launcher.apk) — same as above
-- **Web**: [kernelstrike-web.zip](https://github.com/Legitables/kernelstrike-releases/releases/download/latest/kernelstrike-web.zip) — plays directly in browser, no install
+- **Games & portfolio**: [city.kernelstrike.us/work](https://city.kernelstrike.us/work/)
 
 Links always point to the latest build — no need to check back here for a new tag.
 
